@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-outfit: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #f5f6f8;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* 10 cycling soft pastel top radial gradients */
+.bg-soft-aura {
+  transition: opacity 420ms ease;
+}
+
+.bg-soft-aura-sky {
+  background: radial-gradient(92% 68% at 50% 0%, rgba(186, 230, 253, 0.72) 0%, rgba(224, 242, 254, 0.42) 48%, rgba(245, 246, 248, 0) 82%);
+}
+
+.bg-soft-aura-rose {
+  background: radial-gradient(92% 68% at 50% 0%, rgba(254, 205, 211, 0.72) 0%, rgba(255, 228, 230, 0.42) 48%, rgba(245, 246, 248, 0) 82%);
+}
+
+.bg-soft-aura-mint {
+  background: radial-gradient(92% 68% at 50% 0%, rgba(167, 243, 208, 0.72) 0%, rgba(209, 250, 229, 0.42) 48%, rgba(245, 246, 248, 0) 82%);
+}
+
+.bg-soft-aura-lavender {
+  background: radial-gradient(92% 68% at 50% 0%, rgba(221, 214, 254, 0.72) 0%, rgba(237, 233, 254, 0.42) 48%, rgba(245, 246, 248, 0) 82%);
+}
+
+.bg-soft-aura-peach {
+  background: radial-gradient(92% 68% at 50% 0%, rgba(254, 215, 170, 0.72) 0%, rgba(255, 237, 213, 0.42) 48%, rgba(245, 246, 248, 0) 82%);
+}
+
+.bg-soft-aura-aqua {
+  background: radial-gradient(92% 68% at 50% 0%, rgba(165, 243, 252, 0.72) 0%, rgba(207, 250, 254, 0.42) 48%, rgba(245, 246, 248, 0) 82%);
+}
+
+.bg-soft-aura-coral {
+  background: radial-gradient(92% 68% at 50% 0%, rgba(254, 202, 202, 0.72) 0%, rgba(254, 226, 226, 0.42) 48%, rgba(245, 246, 248, 0) 82%);
+}
+
+.bg-soft-aura-indigo {
+  background: radial-gradient(92% 68% at 50% 0%, rgba(199, 210, 254, 0.72) 0%, rgba(224, 231, 255, 0.42) 48%, rgba(245, 246, 248, 0) 82%);
+}
+
+.bg-soft-aura-teal {
+  background: radial-gradient(92% 68% at 50% 0%, rgba(153, 246, 228, 0.72) 0%, rgba(204, 251, 241, 0.42) 48%, rgba(245, 246, 248, 0) 82%);
+}
+
+.bg-soft-aura-amber {
+  background: radial-gradient(92% 68% at 50% 0%, rgba(253, 230, 138, 0.72) 0%, rgba(254, 243, 199, 0.42) 48%, rgba(245, 246, 248, 0) 82%);
+}
+
+/* 48x48 translucent white grid masked to fade cleanly to transparent by ~74% height */
+.bg-soft-grid {
+  background-size: 48px 48px;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.58) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.58) 1px, transparent 1px);
+  background-position: center top;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.55) 42%, rgba(0, 0, 0, 0) 74%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.55) 42%, rgba(0, 0, 0, 0) 74%);
+}
+
+.desktop-stage {
+  width: 1280px;
+  min-height: 740px;
+  transform-origin: center center;
+}
+
+.custom-scrollbar::-webkit-scrollbar,
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes drawSquareBorder {
+  from {
+    stroke-dashoffset: 640;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes stepFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-draw-border {
+  stroke-dasharray: 640;
+  stroke-dashoffset: 0;
+  animation: drawSquareBorder 0.75s ease-out forwards;
+}
+
+.animate-step-in {
+  animation: stepFadeIn 0.32s ease-out both;
+}
+
+@keyframes wrongVibrate {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  15%, 55% {
+    transform: translateX(-6px);
+  }
+  35%, 75% {
+    transform: translateX(6px);
+  }
+  90% {
+    transform: translateX(-3px);
+  }
+}
+
+.animate-vibrate {
+  animation: wrongVibrate 0.38s ease-in-out;
+}
+

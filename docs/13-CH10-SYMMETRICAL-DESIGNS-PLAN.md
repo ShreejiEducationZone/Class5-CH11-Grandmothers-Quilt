@@ -1,0 +1,22 @@
+# 13 — Chapter 10 Master Plan: Symmetrical Designs (`ch10.pdf`, Pages 1–6 / pp. 136–141)
+
+> **Pedagogy Standard:** Follows `/docs/00-INDEX.md`–`09-PDF-TO-GAME-CONVERSION-PLAYBOOK.md` and uses responsive, open-air `OpenWorldStage` layouts (no rigid scaled boxes, no box-in-box clutter, full tablet/desktop support, `< 200ms` snappy interactions, and concrete → pictorial → abstract micro-steps).
+
+---
+
+## Full Chapter 10 PDF Decomposition Roadmap (6 PDF Pages → 12 Micro-Step Interactive Pages)
+
+| NCERT PDF Page | Textbook Content & Questions | App Page | Interactive Metaphor & Game Mechanic |
+| :--- | :--- | :--- | :--- |
+| **PDF p.1 (p. 136 Top)** | **Alphabet Cutout** story (Prem & Manu, Lali's `'Happy Birthday'`) + 4-step **Letter `A`** (`1/2` fold) & 4-step **Letter `H`** (`1/4` fold) | **`Page1`** | Fullscreen Birthday Craft Story Slide + Hands-On **Paper Fold, Trace & Cut Lab** (including the "cut away from fold" failure trap!) |
+| **PDF p.1 (p. 136 Mid)** | **`E N X T K V O`** symmetry test + 3 NCERT questions (Horizontal, Vertical, Both) | **`Page2`** | Interactive **Paper Fold Overlay Simulator** (toggle Vertical/Horizontal crease to watch translucent halves align or mismatch) + 3-Question Sorter |
+| **PDF p.1 (p. 136 Bot)** | **Let Us Do**: Cutouts of `diya`, `boat`, and **border pictures** (arrow, tree, bowtie, butterfly, kite, heart, umbrella, clover, plane, leaf) | **`Page3`** | **Border Cutout Scissors Studio**: Pick fold (`1/2 V`, `1/2 H`, `1/4`), test wrong-fold previews, snip outline, and decorate Lali's Birthday Banner! |
+| **PDF p.2 (p. 137 Top)** | **Let Us Make a Windmill *Firki*** (9 craft steps + loose pin vs tight pin wind test) | **`Page4`** | Story slide + Interactive **9-Step Origami Firki Crafter** (`Square → X folds → Halfway cut trap → Every other corner curl → Pin & Blow Wind!`) |
+| **PDF p.2 (p. 137 Bot)** | **Observe the dot in the firki**: `Initial`, `1/4`, `1/2`, `3/4`, `Full turn` + *"Does the firki look the same?"* | **`Page5`** | **Firki Rotation Lab**: Spin 4-blade pinwheel (`1/4, 1/2, 3/4, Full` + smooth angle dial) over a dotted ghost silhouette + broken-blade comparison |
+| **PDF p.3 (p. 138 Top)** | **Letter Rotation Table** (`H, I, X, Y` with orientation dots) + Lightbulb rule (`H` at `1/2`, `Firki` at `1/4, 1/2, 3/4`) | **`Page6`** | **Tracing Paper & Center-Nail Spinner** rotating `H, I, X, Y` onto ghost templates + live 6-column PDF table stamping |
+| **PDF p.3 (p. 138 Bot)** | **Let Us Do**: Symmetry in **digits (`1–9, 0`)** + numbers **`11, 1001`** + give examples of **2-, 3-, 4-digit** numbers | **`Page7`** | **Digit Mirror & Turn Inspector (`0–9`)** + **`11 & 1001` Test** + **2-, 3-, 4-Digit Number Symmetry Forge** (Rotational Only `69`, Reflection Only `303`, Both `1001`) |
+| **PDF p.4 (p. 139 Top)** | **Making Designs `(a)–(d)`** (Blue triangles + circle design modified for `1/2` turn, `1/4` turn, and reflection lines) | **`Page8`** | **Design Repair Forge `(a)→(d)`**: Spin initial asymmetric shape, snap missing left wing for `1/2` turn, add top/bottom circles for `1/4` turn, reveal mirror lines |
+| **PDF p.4 (p. 139 Bot)** | **Let Us Think**: `2×2` Green/Red square (`1/2` vs `1/4` turn) + Colour **8-slice square** in 2 colours (`1/4` turn, count matches, check reflection) | **`Page9`** | **2×2 Tile Flipper** + Live **8-Slice Radial Canvas** with automatic real-time `1/4`, `1/2`, `3/4` rotation & reflection line analyzer |
+| **PDF p.4 Bot + p.5 Top (p. 140)** | **4-Square + 4-Triangle shape** questions (reflection, lines, rotational turn, both) + **Build & Sort into 3 categories** | **`Page10`** | **NCERT Mosaic Inspector** (V+H mirror lines + `1/2`-turn spin) + **Square & Triangle Magnetic Board** sorting creations into 3 buckets (`Rot Only`, `Ref Only`, `Both`) |
+| **PDF p.5 Bot + p.6 Top (p. 140–141)** | **Let Us Explore**: Rajasthan Wooden Block Printing + Match Blocks `(i)–(v)` to Half-Prints `(a)–(e)` + **Design A & B** 4-stamp patterns | **`Page11`** | Illustrated Rajasthan Workshop slide + **Wood-Block Stamp & Flip Matcher** + **4-Stamp Radial Textile Press** (`Design A & B`) |
+| **PDF p.6 Bot (p. 141)** | **Let Us Do**: Border shapes (`✓` reflection & `*` rotational) + **Project Work**: **Okra (*Bhindi*)** & **Potato (*Aloo*)** block patterns | **`Page12`** | Interactive **Border Frame Classifier (`✓` & `*` with Mirror/Spin X-Ray)** + **Vegetable Stamp Print Atelier** (`Bhindi` & `Aloo`) & Chapter Finale |

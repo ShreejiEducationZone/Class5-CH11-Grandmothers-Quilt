@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Archive, reference PDFs, and AI Studio cache
+*.zip
+*.pdf
+.aistudio/
